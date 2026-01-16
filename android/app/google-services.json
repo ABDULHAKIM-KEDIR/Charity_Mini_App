@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1044725609500",
+    "project_id": "charityminiapp-9e10c",
+    "storage_bucket": "charityminiapp-9e10c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044725609500:android:f995d03bee970ceca99bd9",
+        "android_client_info": {
+          "package_name": "com.example.charityminiapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1044725609500-n3v6gulss90hpvvm0vn46b2kaq69gt8b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.charityminiapp",
+            "certificate_hash": "090b42c22d3db0bf6739c8016df61724dfdd22a5"
+          }
+        },
+        {
+          "client_id": "1044725609500-j8mojtrdfsvinh3shmtfi86ec44n9q1p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwbdQQsh5z7VjMrEajfEnJaQE_FmwNCXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1044725609500-j8mojtrdfsvinh3shmtfi86ec44n9q1p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1044725609500-hrhq7aqfcjd77vjeos7g1r0t88199pkp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.charityminiapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
